@@ -1,10 +1,10 @@
-import React from 'react'
+import React from "react";
 
 interface InputSectionProps {
-  inputValue: string
-  error: string
-  onInputChange: (value: string) => void
-  onSubmit: () => void
+  inputValue: string;
+  error: string;
+  onInputChange: (value: string) => void;
+  onSubmit: () => void;
 }
 
 export const InputSection: React.FC<InputSectionProps> = ({
@@ -14,10 +14,10 @@ export const InputSection: React.FC<InputSectionProps> = ({
   onSubmit,
 }) => {
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (e.key === 'Enter') {
-      onSubmit()
+    if (e.key === "Enter") {
+      onSubmit();
     }
-  }
+  };
 
   return (
     <div className="bg-white rounded-lg shadow-md p-6 mb-8">
@@ -50,5 +50,5 @@ export const InputSection: React.FC<InputSectionProps> = ({
         </div>
       )}
     </div>
-  )
-}
+  );
+};

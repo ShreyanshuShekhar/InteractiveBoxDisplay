@@ -1,4 +1,4 @@
-import React from 'react'
+import React from "react";
 
 export const Instructions: React.FC = () => {
   return (
@@ -12,5 +12,5 @@ export const Instructions: React.FC = () => {
         <li>Boxes are arranged in a C-shape pattern</li>
       </ul>
     </div>
-  )
-}
+  );
+};
